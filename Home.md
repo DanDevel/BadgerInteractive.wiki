@@ -1,6 +1,6 @@
 Welcome to the BadgerInteractive wiki!
 
-This is a  **MEME GENERATOR**
+This is a  **MEME GENERATOR** made with Python 
 (they are very cool try it out!)
 
 Send a tweet with text and auto generated meme , any place in US or France. 
